@@ -41,7 +41,7 @@ def read_root():
     """
     Root endpoint to verify the API is running.
     """
-    return jsonify({"message": "Welcome to the Agentic AI Dashboard Flask API"}), 200
+    return jsonify({"message": "Welcome to the Agentic AI Dashboard API"}), 200
 
 # --- Agent Endpoints ---
 
