@@ -9,7 +9,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: aiinhome-aivista/new_agent_1_be
+  IMAGE_NAME: aiinhome-aivista/Agentic_dashboard
   CONTAINER_NAME: agent_dashboard-be
   IMAGE_TAG: main
   HOST_PORT: 3016
