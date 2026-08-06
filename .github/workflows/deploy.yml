@@ -13,7 +13,7 @@ env:
   CONTAINER_NAME: agent_dashboard-be
   IMAGE_TAG: main
   HOST_PORT: 3016
-  CONTAINER_PORT: 5000
+  CONTAINER_PORT: 8000
 
 jobs:
 
