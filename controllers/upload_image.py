@@ -25,7 +25,10 @@ def upload_image(agent_id):
         return jsonify({"error": "No selected file"}), 400
         
     if file and allowed_file(file.filename):
-        filename = secure_filename(file.filename)
+        import time
+        original_filename = secure_filename(file.filename)
+        # Make filename unique to prevent overwriting images from other agents with the same original filename
+        filename = f"{agent_id}_{int(time.time())}_{original_filename}"
         
         # Ensure upload folder exists
         os.makedirs(current_app.config['UPLOAD_FOLDER'], exist_ok=True)
