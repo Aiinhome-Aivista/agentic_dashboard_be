@@ -22,6 +22,8 @@ def update_agent(agent_id):
         agent.agent_number = data['agent_number']
     if 'image' in data:
         agent.image = data['image']
+    if 'is_visible' in data:
+        agent.is_visible = data['is_visible']
 
     db_session.commit()
     return jsonify(agent.to_dict()), 200

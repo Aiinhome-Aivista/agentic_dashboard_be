@@ -15,7 +15,8 @@ def create_agent():
         agent_name=data['agent_name'],
         agent_url=data['agent_url'],
         agent_number=data['agent_number'],
-        image=data.get('image')
+        image=data.get('image'),
+        is_visible=data.get('is_visible', True)
     )
     
     db_session.add(new_agent)
